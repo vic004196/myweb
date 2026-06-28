@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waswa Vic | Software Engineer</title>
+</head>
+<body>
+<nav>
+    <h2>Waswa Vic</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+<div class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm Victor waswa</h1>
+        <h2 id="typing"></h2>
+        <p>
+            I am a passionate Software Engineer from Zetech University,
+            dedicated to building efficient and innovative software solutions.
+        </p>
+        <a href="files/Waswa_CV.pdf" download class="download-btn">Download CV</a>
+    </div>
+
+    <img src="images/vic.jpg" alt="Victor Waswa" class="profile-pic">
+</div>
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I specialize in building web applications using HTML, CSS,
+        JavaScript and modern technologies. I enjoy solving real-world problems
+        and continuously improving my skills.
+    </p>
+</section>
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Home Based Nursing System</h3>
+            <p>System for managing patient home care services.</p>
+        </div>
+        <div class="card">
+            <h3>School Parking System</h3>
+            <p>Smart parking management for institutions.</p>
+            
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Waswa | Software Engineer
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+let text = "Software Engineer";
+let i = 0;
+
+function typeEffect(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeEffect, 80);
+    }
+}
+
+typeEffect();
+</script>
+
+</body>
+</html>
